@@ -26,13 +26,13 @@ function loadPicker() {
 function onPick(data) {
   if (data.action === google.picker.Action.PICKED) {
     const [file] = data.docs;
-    show("正在打开 " + file.name, false);
     void ask({ type: "drive-picked", file: { id: file.id, name: file.name, size: Number(file.sizeBytes) || 0 } });
   }
   if (data.action === google.picker.Action.CANCEL) void ask({ type: "drive-cancelled" });
 }
 async function choose() {
-  show("正在打开 Google Drive…", false);
+  // 平时不显示任何文字，直接出现 Google 的窗口；网络很慢时才说明在等什么。
+  const slow = setTimeout(() => show("正在连接 Google Drive…", false), 6000);
   try {
     const [reply] = await Promise.all([ask({ type: "drive-token" }), loadPicker()]);
     if (!reply?.token) throw new Error(reply?.error || "没有获得授权");
@@ -43,8 +43,10 @@ async function choose() {
       .addView(pdfs().setLabel("全部 PDF"))
       .addView(pdfs().setOwnedByMe(false).setLabel("与我共享"))
       .setCallback(onPick).build().setVisible(true);
-    show("请在 Google 窗口里选择一个 PDF", false);
+    clearTimeout(slow);
+    show("", false);
   } catch (error) {
+    clearTimeout(slow);
     show(error.message);
   }
 }
