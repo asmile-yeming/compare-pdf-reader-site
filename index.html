@@ -5,12 +5,12 @@
 <header><img src="icon.png" alt=""><h1>Compare PDF Reader</h1></header>
 <p>Compare PDF Reader 是一个 Chrome 扩展，用来在浏览器里专注阅读本机和云盘里的 PDF。</p>
 <h2>主要功能</h2>
-<ul><li>单页、连续双页、左右独立双页阅读</li><li>浏览 PDF 自带的大纲；没有大纲时可以在本机生成</li><li>高亮、下划线、波浪线和文字批注</li><li>选中文字后翻译或查词</li><li>可选：从 Google Drive、Dropbox 或百度网盘打开 PDF</li><li>可选：把批注同步到你自己的云盘或对象存储</li></ul>
+<ul><li>单页、连续双页、左右独立双页阅读</li><li>浏览 PDF 自带的大纲；没有大纲时可以在本机生成</li><li>高亮、下划线、波浪线和文字批注</li><li>选中文字后翻译或查词</li><li>可选：从 Google Drive 或 Dropbox 打开 PDF</li><li>可选：把批注同步到你自己的云盘或对象存储</li></ul>
 <h2>云盘和对象存储</h2>
 <p>连接完全可选，也可以同时连接几处。同步批注后，重装扩展或换电脑仍能找回。扩展不会上传 PDF。</p>
 <ul><li><strong>Google Drive：</strong>同步批注，打开你选中的 PDF。只用 <code>drive.file</code> 权限，只能访问扩展自己创建的文件和你用它打开的文件，看不到 Drive 里的其他文件。</li>
 <li><strong>Dropbox：</strong>批注存在扩展自己的应用文件夹里；打开 PDF 时，用 Dropbox 官方的选文件窗口，只能得到你选中的文件。</li>
-<li><strong>百度网盘：</strong>批注存在“我的应用数据/ComparePDF”里，也可以打开你放进这个文件夹的 PDF，单个不超过 50 MB。</li>
+<li><strong>百度网盘：</strong>只用来同步批注，存在“我的应用数据/ComparePDF”里，不能从里面打开 PDF。</li>
 <li><strong>对象存储：</strong>可以填写自己的存储桶，例如阿里云 OSS、腾讯云 COS 或 Amazon S3，只用来同步批注，不能从里面打开 PDF。</li></ul>
 <h2>隐私</h2>
 <p>详见<a href="privacy.html">隐私政策 / Privacy Policy</a>。</p>
@@ -18,7 +18,7 @@
 <p lang="en">Compare PDF Reader is a Chrome extension for reading PDFs from your computer or cloud drive, with single-page and side-by-side views, outlines, highlights and notes. Connecting a cloud service is optional, and the extension never uploads PDFs.</p>
 <ul lang="en"><li><strong>Google Drive:</strong> sync annotations and open PDFs you select. The extension requests only the <code>drive.file</code> scope, so it can access only files it creates or that you open with it.</li>
 <li><strong>Dropbox:</strong> sync annotations to the extension's own app folder, and open PDFs you pick in Dropbox's official file chooser.</li>
-<li><strong>Baidu Netdisk:</strong> sync annotations to the extension's own app folder, and open PDFs you put there, up to 50 MB each.</li>
+<li><strong>Baidu Netdisk:</strong> sync annotations to the extension's own app folder. PDFs cannot be opened from it.</li>
 <li><strong>Object storage:</strong> sync annotations to your own bucket, such as Alibaba Cloud OSS, Tencent Cloud COS or Amazon S3. PDFs cannot be opened from it.</li></ul>
 <p lang="en">See the <a href="privacy.html">Privacy Policy</a>.</p>
 <footer>联系 / Contact：<a href="mailto:asmile.ymsu@gmail.com">asmile.ymsu@gmail.com</a></footer>

@@ -16,7 +16,7 @@
 <h2>Dropbox（可选）</h2>
 <ul><li><strong>批注同步：</strong>扩展只能读写它在你 Dropbox 里的应用文件夹。它还会读取你的账号邮箱，只用来显示批注存到了哪个账号。</li><li><strong>打开 PDF：</strong>你在 Dropbox 官方的选文件窗口里选中文件后，扩展会得到该文件的编号、名称、大小和 4 小时内有效的下载链接，用来下载这个 PDF。选文件页面放在本网站上，只负责转交这些信息，不会保存。看不到你没有选中的文件。</li></ul>
 <h2>百度网盘（可选）</h2>
-<ul><li><strong>访问：</strong>扩展只读写“我的应用数据/ComparePDF”文件夹：在里面保存批注，列出并下载你放进去的 PDF。它还会读取你的账号名称和编号，用来显示和区分账号。</li><li><strong>登录：</strong>登录凭证 30 天后到期，到期后需要重新登录。</li></ul>
+<ul><li><strong>访问：</strong>扩展只读写“我的应用数据/ComparePDF”文件夹，只在里面保存、读取和合并批注文件，不从里面打开 PDF。它还会读取你的账号名称和编号，用来显示和区分账号。</li><li><strong>登录：</strong>登录凭证 30 天后到期，到期后需要重新登录。</li></ul>
 <h2>对象存储（可选）</h2>
 <p>你可以填写自己的对象存储（例如阿里云 OSS、腾讯云 COS 或 Amazon S3）来保存批注。扩展通过 HTTPS 直接连接你填写的存储桶，只在里面保存、读取和合并批注文件，不从里面打开 PDF。密钥只用来给这些请求签名，不会发送给开发者。建议使用只能访问这个存储桶的子账号密钥。</p>
 <h2>翻译和查词</h2>
@@ -30,7 +30,7 @@
 <p><strong>Annotation sync (optional).</strong> Annotations are uploaded only to the places you turn on. Annotation files contain the text you marked, your notes, their positions, and the PDF's file name and content fingerprint. The extension never uploads PDFs.</p>
 <p><strong>Google Drive (optional).</strong> If you connect Google Drive, the extension requests only the <code>drive.file</code> scope. It accesses only files it creates or files you open with it, and uses them only to save, read and merge your annotations and to download and open the PDFs you select in Google's file picker. The picker page on this site receives a temporary access token from the extension to show Google's window and does not store it. Annotation files are stored in your own Drive and on your device. PDFs you select are downloaded to your computer and are never uploaded.</p>
 <p><strong>Dropbox (optional).</strong> For annotation sync, the extension can read and write only its own app folder, and reads your account email only to show which account is in use. When you pick a PDF in Dropbox's official file chooser, the extension receives that file's ID, name, size and a download link valid for 4 hours, and uses them to download the PDF. The chooser page on this site only passes these details to the extension and does not store them.</p>
-<p><strong>Baidu Netdisk (optional).</strong> The extension reads and writes only its own app folder (/apps/ComparePDF), where it saves annotations and lists and downloads PDFs you put there. It reads your account name and ID to show and tell accounts apart. The sign-in expires after 30 days.</p>
+<p><strong>Baidu Netdisk (optional).</strong> The extension reads and writes only its own app folder (/apps/ComparePDF), only to save, read and merge annotation files, and does not open PDFs from it. It reads your account name and ID to show and tell accounts apart. The sign-in expires after 30 days.</p>
 <p><strong>Object storage (optional).</strong> You can enter your own object storage bucket, such as Alibaba Cloud OSS, Tencent Cloud COS or Amazon S3. The extension connects to it directly over HTTPS, only to save, read and merge annotation files, and does not open PDFs from it. Your key is used only to sign these requests and is never sent to the developer.</p>
 <p><strong>Sharing.</strong> Google user data is not sold, shared or transferred, and is not used for advertising or to train AI models.</p>
 <p><strong>Limited Use.</strong> Compare PDF Reader's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
