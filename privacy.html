@@ -3,23 +3,40 @@
 <title>隐私政策 – Compare PDF Reader</title><link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css"></head>
 <body><main>
 <header><img src="icon.png" alt=""><h1>隐私政策</h1></header>
-<p class="muted">Compare PDF Reader · 更新日期：2026 年 12 月 28 日 · <a href="#en">English</a></p>
+<p class="muted">Compare PDF Reader · 更新日期：2026 年 12 月 29 日 · <a href="#en">English</a></p>
 <h2>保存在你电脑上的数据</h2>
-<p>批注、阅读位置、最近打开的文件、生成的大纲和设置都保存在你的浏览器或你选择的文件夹里。扩展的开发者没有服务器来接收这些数据，也收不到它们。</p>
+<p>扩展的开发者没有服务器来接收你的数据，也收不到它们。下面这些只保存在你的浏览器，或你选择的文件夹里：</p>
+<ul><li><strong>阅读数据：</strong>批注、阅读位置、最近打开的文件、生成的大纲和设置。</li>
+<li><strong>PDF 副本：</strong>为了方便再次打开，扩展会在浏览器里保留最近从本机打开的 PDF 的副本。从云盘打开 PDF 时，会问你要不要存到自己的文件夹；不存的话，扩展里留一份。云盘 PDF 的副本合计最多 2 GB，超出时先清理最久没打开的。你自己文件夹里的文件，扩展不会清理。</li>
+<li><strong>登录信息：</strong>Google 的登录由 Chrome 保管。Dropbox 和百度网盘的登录凭证、账号名称，以及你填写的对象存储密钥，保存在扩展的本机存储里，没有另外加密，请不要在公用电脑上登录。</li></ul>
+<h2>批注同步（可选）</h2>
+<p>只有你主动开启后，批注才会上传到你选的地方，可以同时选几处。批注文件包含你标注的原文、你写的批注、标注位置，以及 PDF 的文件名和内容指纹。扩展不会把 PDF 上传到任何云盘或对象存储。</p>
 <h2>Google Drive（可选）</h2>
-<ul><li><strong>访问：</strong>只有你主动连接后才会使用 Drive。扩展只申请 <code>drive.file</code> 权限，只能访问它自己创建的文件，或你用它打开的文件。</li><li><strong>使用：</strong>用来保存、读取和合并你的批注，以及下载并打开你在 Google 选文件窗口里选中的 PDF。选文件页面放在本网站上，它从扩展得到临时登录凭证来显示 Google 的窗口，不会保存凭证。</li><li><strong>存储：</strong>批注文件存在你自己的 Google Drive，并在本机保留一份。文件里包含你标注的原文、你写的批注、标注位置，以及 PDF 的文件名和内容指纹。选中的 PDF 会下载到你的浏览器里，不会上传。</li><li><strong>共享：</strong>不会出售、共享或转让你的 Google 用户数据，不用于广告，也不用于训练 AI 模型。</li></ul>
+<ul><li><strong>访问：</strong>只有你主动连接后才会使用 Drive。扩展只申请 <code>drive.file</code> 权限，只能访问它自己创建的文件，或你用它打开的文件。</li><li><strong>使用：</strong>用来保存、读取和合并你的批注，以及下载并打开你在 Google 选文件窗口里选中的 PDF。选文件页面放在本网站上，它从扩展得到临时登录凭证来显示 Google 的窗口，不会保存凭证。</li><li><strong>存储：</strong>批注文件存在你自己的 Google Drive，并在本机保留一份。选中的 PDF 会下载到你的电脑上，不会上传。</li><li><strong>共享：</strong>不会出售、共享或转让你的 Google 用户数据，不用于广告，也不用于训练 AI 模型。</li></ul>
+<h2>Dropbox（可选）</h2>
+<ul><li><strong>批注同步：</strong>扩展只能读写它在你 Dropbox 里的应用文件夹。它还会读取你的账号邮箱，只用来显示批注存到了哪个账号。</li><li><strong>打开 PDF：</strong>你在 Dropbox 官方的选文件窗口里选中文件后，扩展会得到该文件的编号、名称、大小和 4 小时内有效的下载链接，用来下载这个 PDF。选文件页面放在本网站上，只负责转交这些信息，不会保存。看不到你没有选中的文件。</li></ul>
+<h2>百度网盘（可选）</h2>
+<ul><li><strong>访问：</strong>扩展只读写“我的应用数据/ComparePDF”文件夹：在里面保存批注，列出并下载你放进去的 PDF。它还会读取你的账号名称和编号，用来显示和区分账号。</li><li><strong>登录：</strong>登录凭证 30 天后到期，到期后需要重新登录。</li></ul>
+<h2>对象存储（可选）</h2>
+<p>你可以填写自己的对象存储（例如阿里云 OSS、腾讯云 COS 或 Amazon S3）来保存批注。扩展通过 HTTPS 直接连接你填写的存储桶，只在里面保存、读取和合并批注文件，不从里面打开 PDF。密钥只用来给这些请求签名，不会发送给开发者。建议使用只能访问这个存储桶的子账号密钥。</p>
 <h2>翻译和查词</h2>
-<p>你使用翻译时，选中的文字会发送给 Google 翻译；你查单词或播放发音时，该单词会发送给有道词典。这些文字由对应服务按其隐私政策处理。通过 Google Drive 取得的数据不会自动发送给这些服务。</p>
+<p>你使用翻译时，选中的文字会发送给 Google 翻译；你查单词或播放发音时，该单词会发送给有道词典。这些文字由对应服务按其隐私政策处理。从云盘取得的内容不会自动发送给这些服务。</p>
 <h2>断开和删除</h2>
-<p>你可以随时在 <a href="https://myaccount.google.com/connections">Google 账号的第三方连接</a>里撤销授权，并在 Drive 里删除批注文件。移除扩展会清除浏览器里保存的数据。</p>
-<h2>联系</h2><p>有问题请写信到 <a href="mailto:asmile.ymsu@gmail.com">asmile.ymsu@gmail.com</a>。政策有变化时会更新本页。</p>
+<ul><li><strong>停止同步：</strong>在扩展的 ⋮ 菜单里关掉对应的开关。Dropbox 和百度网盘的登录凭证会同时从扩展里删除；对象存储的密钥会保留，可以在它的“修改”窗口里删除。</li><li><strong>撤销授权：</strong>可以在 <a href="https://myaccount.google.com/connections">Google 账号的第三方连接</a>和 <a href="https://www.dropbox.com/account/connected_apps">Dropbox 的已关联应用</a>里撤销。对象存储的密钥可以在服务商的控制台停用。</li><li><strong>删除数据：</strong>已经上传的批注文件不会因为停止同步而删除，需要你在对应的云盘或存储桶里删除。移除扩展会清除浏览器里保存的批注、PDF 副本、登录凭证和密钥；你自己文件夹里的文件不受影响。</li></ul>
+<h2>联系</h2><p>有问题请写信到 <a href="mailto:asmile.ymsu@gmail.com">asmile.ymsu@gmail.com</a>。政策有变化时会更新本页。本网站托管在 GitHub Pages 上，访问记录由 GitHub 按其隐私政策处理。</p>
 <section id="en" lang="en"><h2>Privacy Policy (English)</h2>
-<p><strong>Local data.</strong> Annotations, reading positions, recent files, generated outlines and settings are stored in your browser or in a folder you choose. The developer has no server that receives this data.</p>
-<p><strong>Google Drive (optional).</strong> If you connect Google Drive, the extension requests only the <code>drive.file</code> scope. It accesses only files it creates or files you open with it, and uses them only to save, read and merge your annotations and to download and open the PDFs you select in Google's file picker. The picker page on this site receives a temporary access token from the extension to show Google's window and does not store it. Annotation files contain the text you marked, your notes, their positions, and the PDF's file name and content fingerprint. They are stored in your own Drive and on your device. PDFs you select are downloaded to your browser and are never uploaded.</p>
+<p><strong>Local data.</strong> The developer has no server that receives your data. Annotations, reading positions, recent files, generated outlines and settings are stored in your browser or in a folder you choose. The extension also keeps copies of PDFs you recently opened from your computer. When you open a PDF from a cloud drive, it asks whether to save it to your own folder; otherwise a copy is kept in the extension. Copies of cloud PDFs are limited to 2 GB in total, and the least recently opened are removed first. Files in your own folders are never cleaned up.</p>
+<p><strong>Sign-in data.</strong> Chrome manages the Google sign-in. Dropbox and Baidu Netdisk access tokens, account names, and any object storage keys you enter are kept in the extension's local storage without additional encryption. Do not sign in on a shared computer.</p>
+<p><strong>Annotation sync (optional).</strong> Annotations are uploaded only to the places you turn on. Annotation files contain the text you marked, your notes, their positions, and the PDF's file name and content fingerprint. The extension never uploads PDFs.</p>
+<p><strong>Google Drive (optional).</strong> If you connect Google Drive, the extension requests only the <code>drive.file</code> scope. It accesses only files it creates or files you open with it, and uses them only to save, read and merge your annotations and to download and open the PDFs you select in Google's file picker. The picker page on this site receives a temporary access token from the extension to show Google's window and does not store it. Annotation files are stored in your own Drive and on your device. PDFs you select are downloaded to your computer and are never uploaded.</p>
+<p><strong>Dropbox (optional).</strong> For annotation sync, the extension can read and write only its own app folder, and reads your account email only to show which account is in use. When you pick a PDF in Dropbox's official file chooser, the extension receives that file's ID, name, size and a download link valid for 4 hours, and uses them to download the PDF. The chooser page on this site only passes these details to the extension and does not store them.</p>
+<p><strong>Baidu Netdisk (optional).</strong> The extension reads and writes only its own app folder (/apps/ComparePDF), where it saves annotations and lists and downloads PDFs you put there. It reads your account name and ID to show and tell accounts apart. The sign-in expires after 30 days.</p>
+<p><strong>Object storage (optional).</strong> You can enter your own object storage bucket, such as Alibaba Cloud OSS, Tencent Cloud COS or Amazon S3. The extension connects to it directly over HTTPS, only to save, read and merge annotation files, and does not open PDFs from it. Your key is used only to sign these requests and is never sent to the developer.</p>
 <p><strong>Sharing.</strong> Google user data is not sold, shared or transferred, and is not used for advertising or to train AI models.</p>
 <p><strong>Limited Use.</strong> Compare PDF Reader's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 <p><strong>Translation and dictionary.</strong> When you use translation, the selected text is sent to Google Translate. When you look up a word or play its pronunciation, that word is sent to Youdao Dictionary. Those services handle it under their own policies.</p>
-<p><strong>Disconnecting and deletion.</strong> You can revoke access at any time in <a href="https://myaccount.google.com/connections">your Google Account connections</a> and delete the annotation files from Drive. Removing the extension clears the data stored in the browser.</p>
+<p><strong>Disconnecting and deletion.</strong> Turn off a sync destination in the extension's ⋮ menu at any time. This also removes the Dropbox or Baidu Netdisk token from the extension; object storage keys are kept until you delete them in its settings window. You can revoke access in <a href="https://myaccount.google.com/connections">your Google Account connections</a> and <a href="https://www.dropbox.com/account/connected_apps">your Dropbox connected apps</a>. Uploaded annotation files stay in your drive or bucket until you delete them there. Removing the extension clears the annotations, PDF copies, tokens and keys stored in the browser, but not files in your own folders.</p>
+<p><strong>Hosting.</strong> This site is hosted on GitHub Pages; GitHub handles access logs under its own privacy policy.</p>
 <p><strong>Contact.</strong> <a href="mailto:asmile.ymsu@gmail.com">asmile.ymsu@gmail.com</a></p></section>
 <footer><a href="index.html">返回首页 / Home</a></footer>
 </main></body></html>
