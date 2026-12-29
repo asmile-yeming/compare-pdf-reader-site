@@ -19,8 +19,8 @@
 <ul><li><strong>访问：</strong>扩展只读写“我的应用数据/ComparePDF”文件夹，只在里面保存、读取和合并批注文件，不从里面打开 PDF。它还会读取你的账号名称和编号，用来显示和区分账号。</li><li><strong>登录：</strong>登录凭证 30 天后到期，到期后需要重新登录。</li></ul>
 <h2>对象存储（可选）</h2>
 <p>你可以填写自己的对象存储（例如阿里云 OSS、腾讯云 COS 或 Amazon S3）来保存批注。扩展通过 HTTPS 直接连接你填写的存储桶，只在里面保存、读取和合并批注文件，不从里面打开 PDF。密钥只用来给这些请求签名，不会发送给开发者。建议使用只能访问这个存储桶的子账号密钥。</p>
-<h2>翻译和查词</h2>
-<p>你使用翻译时，选中的文字会发送给 Google 翻译；你查单词或播放发音时，该单词会发送给有道词典。这些文字由对应服务按其隐私政策处理。从云盘取得的内容不会自动发送给这些服务。</p>
+<h2>查词</h2>
+<p>你在 PDF 里双击一个词时，这个词会同时发送给 Google 翻译和有道词典，用来显示中文翻译和词典释义。点播放发音时，会再次发送给有道词典。只发送这一个词，不发送前后文、文件名或 PDF 内容；不双击就不会发送，从云盘打开的 PDF 也一样。发送的词由这两个服务按各自的隐私政策处理。</p>
 <h2>断开和删除</h2>
 <ul><li><strong>停止同步：</strong>在扩展的 ⋮ 菜单里关掉对应的开关。Dropbox 和百度网盘的登录凭证会同时从扩展里删除；对象存储的密钥会保留，可以在它的“修改”窗口里删除。</li><li><strong>撤销授权：</strong>可以在 <a href="https://myaccount.google.com/connections">Google 账号的第三方连接</a>和 <a href="https://www.dropbox.com/account/connected_apps">Dropbox 的已关联应用</a>里撤销。对象存储的密钥可以在服务商的控制台停用。</li><li><strong>删除数据：</strong>已经上传的批注文件不会因为停止同步而删除，需要你在对应的云盘或存储桶里删除。移除扩展会清除浏览器里保存的批注、PDF 副本、登录凭证和密钥；你自己文件夹里的文件不受影响。</li></ul>
 <h2>联系</h2><p>有问题请写信到 <a href="mailto:asmile.ymsu@gmail.com">asmile.ymsu@gmail.com</a>。政策有变化时会更新本页。本网站托管在 GitHub Pages 上，访问记录由 GitHub 按其隐私政策处理。</p>
@@ -34,7 +34,7 @@
 <p><strong>Object storage (optional).</strong> You can enter your own object storage bucket, such as Alibaba Cloud OSS, Tencent Cloud COS or Amazon S3. The extension connects to it directly over HTTPS, only to save, read and merge annotation files, and does not open PDFs from it. Your key is used only to sign these requests and is never sent to the developer.</p>
 <p><strong>Sharing.</strong> Google user data is not sold, shared or transferred, and is not used for advertising or to train AI models.</p>
 <p><strong>Limited Use.</strong> Compare PDF Reader's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
-<p><strong>Translation and dictionary.</strong> When you use translation, the selected text is sent to Google Translate. When you look up a word or play its pronunciation, that word is sent to Youdao Dictionary. Those services handle it under their own policies.</p>
+<p><strong>Word lookup.</strong> When you double-click a word in a PDF, that word is sent to both Google Translate and Youdao Dictionary to show a Chinese translation and dictionary definitions. Playing its pronunciation sends it to Youdao again. Only that word is sent, not the surrounding text, the file name or other PDF content, and nothing is sent unless you double-click. This also applies to PDFs opened from a cloud drive. Those services handle the word under their own policies.</p>
 <p><strong>Disconnecting and deletion.</strong> Turn off a sync destination in the extension's ⋮ menu at any time. This also removes the Dropbox or Baidu Netdisk token from the extension; object storage keys are kept until you delete them in its settings window. You can revoke access in <a href="https://myaccount.google.com/connections">your Google Account connections</a> and <a href="https://www.dropbox.com/account/connected_apps">your Dropbox connected apps</a>. Uploaded annotation files stay in your drive or bucket until you delete them there. Removing the extension clears the annotations, PDF copies, tokens and keys stored in the browser, but not files in your own folders.</p>
 <p><strong>Hosting.</strong> This site is hosted on GitHub Pages; GitHub handles access logs under its own privacy policy.</p>
 <p><strong>Contact.</strong> <a href="mailto:asmile.ymsu@gmail.com">asmile.ymsu@gmail.com</a></p></section>
