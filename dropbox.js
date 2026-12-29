@@ -26,19 +26,27 @@ async function send(request) {
     show("没有连上插件，请刷新插件后重试：" + error.message);
   }
 }
+let loaded = null;
 async function choose() {
-  // 平时不显示任何文字，直接出现 Dropbox 的窗口；网络很慢时才说明在等什么。
+  // 直接弹出 Dropbox 的窗口；Chrome 拦下时才显示按钮，点一下再打开。
   const slow = setTimeout(() => show("正在连接 Dropbox…", false), 6000);
   try {
     if (!extensionId || !globalThis.chrome?.runtime?.sendMessage) throw new Error("请从 Compare PDF Reader 插件里点“Dropbox”打开本页");
-    await loadChooser();
-    Dropbox.choose({ linkType: "direct", multiselect: false, extensions: [".pdf"], iframe: true,
+    await (loaded ||= loadChooser());
+  } catch (error) {
+    loaded = null;
+    show(error.message);
+    return;
+  } finally { clearTimeout(slow); }
+  show("", false);
+  try {
+    Dropbox.choose({ linkType: "direct", multiselect: false, extensions: [".pdf"],
       success: ([file]) => void send({ type: "dropbox-picked", file: { id: file.id, name: file.name, size: file.bytes, link: file.link } }),
       cancel: () => void send({ type: "dropbox-cancelled" }) });
-    show("", false);
-  } catch (error) {
-    show(error.message);
-  } finally { clearTimeout(slow); }
+  } catch {
+    again.textContent = "从 Dropbox 选择 PDF";
+    show("");
+  }
 }
-again.addEventListener("click", () => location.reload());
+again.addEventListener("click", () => void choose());
 void choose();
